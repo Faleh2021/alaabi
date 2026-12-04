@@ -1,0 +1,6 @@
+{
+  "name": "ألعابي | alaabi",
+  "description": "مجموعة ألعاب ذهنية وألغاز عربية تعمل بدون إنترنت — فرز الألوان، فك الحصار، وكلمة السر.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
