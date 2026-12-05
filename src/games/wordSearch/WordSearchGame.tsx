@@ -209,26 +209,26 @@ export const WordSearchGame: React.FC<WordSearchGameProps> = ({
   };
 
   return (
-    <div className="w-full max-w-3xl mx-auto px-4 py-4 sm:py-6 flex flex-col min-h-[calc(100dvh-16px)] justify-between">
+    <div className="w-full max-w-3xl mx-auto px-4 pt-0 pb-4 sm:pb-6 flex flex-col min-h-dvh justify-between">
       {/* Top HUD */}
-      <header className="flex items-center justify-between gap-2 pb-4 border-b border-slate-800/80">
+      <header className="app-topbar-sticky -mx-4 px-4 flex items-center justify-between gap-2 border-b border-slate-800/80">
         <button
           type="button"
           onClick={() => {
             sound.tap();
             onBackToLevels();
           }}
-          className="inline-flex items-center gap-1.5 min-h-[44px] px-3 py-2 rounded-xl bg-[#131A26] border border-slate-800 text-slate-200 hover:bg-[#1A2333] transition-colors text-sm font-semibold cursor-pointer"
+          className="inline-flex items-center justify-center gap-1.5 min-h-[46px] min-w-[46px] px-3.5 py-2.5 rounded-xl bg-[#182234] border border-slate-700/90 text-slate-100 shadow-sm hover:bg-[#1F2C42] hover:border-slate-600 active:scale-[0.97] transition-all text-sm font-bold whitespace-nowrap shrink-0 cursor-pointer touch-manipulation"
         >
-          <ArrowRight className="w-4 h-4" aria-hidden="true" />
+          <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
           <span>المراحل</span>
         </button>
 
-        <div className="text-center">
-          <h1 className="text-base sm:text-lg font-extrabold text-slate-100 tabular-nums">
-            كلمة السر · مرحلة {level}
+        <div className="text-center min-w-0">
+          <h1 className="text-sm sm:text-lg font-extrabold text-slate-100 tabular-nums truncate">
+            كلمة السر · {level}
           </h1>
-          <p className="text-xs text-emerald-400 font-semibold">{levelData.categoryAr}</p>
+          <p className="text-xs text-emerald-400 font-semibold truncate">{levelData.categoryAr}</p>
         </div>
 
         <div className="min-h-[44px] px-3 flex items-center rounded-xl bg-[#131A26] border border-slate-800 text-sm text-slate-300 tabular-nums whitespace-nowrap shrink-0">

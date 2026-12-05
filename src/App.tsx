@@ -97,7 +97,7 @@ export default function App() {
     view.screen !== 'hub' ? GAMES_REGISTRY.find((g) => g.id === view.gameId) : undefined;
 
   return (
-    <div className="min-h-dvh w-full max-w-[100vw] overflow-x-hidden bg-[#0B0F17] text-slate-100">
+    <div className="min-h-dvh w-full max-w-[100vw] app-shell-safe bg-[#0B0F17] text-slate-100">
       {view.screen === 'hub' && (
         <HomeHub
           progress={progress}

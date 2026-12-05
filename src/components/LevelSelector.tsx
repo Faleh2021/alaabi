@@ -21,14 +21,14 @@ export const LevelSelector: React.FC<LevelSelectorProps> = ({
   const resumeLevel = progress.unlockedLevel;
 
   return (
-    <div dir="rtl" className="w-full max-w-4xl mx-auto px-4 py-5 sm:py-8 text-right">
-      <div className="flex items-center justify-between gap-4 mb-6">
+    <div dir="rtl" className="w-full max-w-4xl mx-auto px-4 pt-0 pb-6 sm:pb-8 text-right">
+      <header className="app-topbar-sticky -mx-4 px-4 flex items-center justify-between gap-3 mb-6 border-b border-slate-800/80">
         <button
           type="button"
           onClick={onBack}
-          className="inline-flex items-center gap-2 min-h-[44px] px-3.5 py-2 rounded-xl bg-[#131A26] border border-slate-800 text-slate-200 hover:bg-[#1A2333] transition-colors text-sm font-semibold cursor-pointer"
+          className="inline-flex items-center justify-center gap-1.5 min-h-[46px] min-w-[46px] px-3.5 py-2.5 rounded-xl bg-[#182234] border border-slate-700/90 text-slate-100 shadow-sm hover:bg-[#1F2C42] hover:border-slate-600 active:scale-[0.97] transition-all text-sm font-bold whitespace-nowrap shrink-0 cursor-pointer touch-manipulation"
         >
-          <ArrowRight className="w-4 h-4" aria-hidden="true" />
+          <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
           <span>الرئيسية</span>
         </button>
 
@@ -44,7 +44,7 @@ export const LevelSelector: React.FC<LevelSelectorProps> = ({
             <span dir="ltr">{completedCount} / {game.totalLevels}</span> مرحلة
           </span>
         </div>
-      </div>
+      </header>
 
       <section className="rounded-2xl bg-[#131A26] border border-slate-800/90 p-5 sm:p-6 mb-6">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-5">

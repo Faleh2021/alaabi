@@ -350,19 +350,19 @@ export const SolitaireGame: React.FC<SolitaireGameProps> = ({
   return (
     <div
       dir="rtl"
-      className="w-full max-w-4xl mx-auto px-2.5 sm:px-4 py-3 sm:py-5 flex flex-col min-h-[calc(100dvh-16px)] justify-between gap-2.5"
+      className="w-full max-w-4xl mx-auto px-2.5 sm:px-4 pt-0 pb-4 sm:pb-5 flex flex-col min-h-dvh justify-between gap-2.5"
     >
       {/* Top HUD */}
-      <header className="flex items-center justify-between gap-2 pb-3 border-b border-slate-800/80">
+      <header className="app-topbar-sticky -mx-2.5 px-2.5 sm:-mx-4 sm:px-4 flex items-center justify-between gap-2 border-b border-slate-800/80">
         <button
           type="button"
           onClick={() => {
             sound.tap();
             onBackToLevels();
           }}
-          className="inline-flex items-center gap-1.5 min-h-[44px] px-3 py-2 rounded-xl bg-[#131A26] border border-slate-800 text-slate-200 hover:bg-[#1A2333] transition-colors text-xs sm:text-sm font-semibold whitespace-nowrap shrink-0 cursor-pointer"
+          className="inline-flex items-center justify-center gap-1.5 min-h-[46px] min-w-[46px] px-3.5 py-2.5 rounded-xl bg-[#182234] border border-slate-700/90 text-slate-100 shadow-sm hover:bg-[#1F2C42] hover:border-slate-600 active:scale-[0.97] transition-all text-sm font-bold whitespace-nowrap shrink-0 cursor-pointer touch-manipulation"
         >
-          <ArrowRight className="w-4 h-4" aria-hidden="true" />
+          <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
           <span>المراحل</span>
         </button>
 
@@ -383,12 +383,12 @@ export const SolitaireGame: React.FC<SolitaireGameProps> = ({
               setDrawCount((d) => (d === 1 ? 3 : 1));
             }}
             aria-label={`نظام السحب: سحب ${drawCount}`}
-            className="min-h-[40px] px-2.5 rounded-xl bg-[#131A26] border border-slate-800 text-[11px] sm:text-xs font-bold text-slate-200 hover:bg-[#1A2333] cursor-pointer tabular-nums whitespace-nowrap"
+            className="min-h-[44px] px-2.5 rounded-xl bg-[#131A26] border border-slate-800 text-[11px] sm:text-xs font-bold text-slate-200 hover:bg-[#1A2333] cursor-pointer tabular-nums whitespace-nowrap"
           >
             سحب {drawCount}
           </button>
 
-          <div className="min-h-[40px] px-2.5 flex items-center gap-2 rounded-xl bg-[#131A26] border border-slate-800 text-[11px] sm:text-xs text-slate-300 tabular-nums whitespace-nowrap">
+          <div className="min-h-[44px] px-2.5 flex items-center gap-2 rounded-xl bg-[#131A26] border border-slate-800 text-[11px] sm:text-xs text-slate-300 tabular-nums whitespace-nowrap">
             <span>
               <strong className="text-rose-400">{state.moves}</strong> حركة
             </span>

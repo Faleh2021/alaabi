@@ -27,8 +27,8 @@ export const HomeHub: React.FC<HomeHubProps> = ({
   const { totalCompleted, totalStars } = getGlobalSummary(progress);
 
   return (
-    <div dir="rtl" className="w-full max-w-6xl mx-auto px-4 py-5 sm:py-8 text-right">
-      <header className="flex flex-wrap items-center justify-between gap-3 pb-5 mb-6 border-b border-slate-800/80">
+    <div dir="rtl" className="w-full max-w-6xl mx-auto px-4 pt-0 pb-6 sm:pb-8 text-right">
+      <header className="app-topbar-sticky -mx-4 px-4 flex flex-wrap items-center justify-between gap-3 mb-6 border-b border-slate-800/80">
         <div className="flex items-center gap-2.5 shrink-0">
           <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#131A26] border border-slate-700/80 flex items-center justify-center shrink-0">
             <svg viewBox="0 0 24 24" className="w-5 h-5 sm:w-6 sm:h-6" fill="none" aria-hidden="true">
