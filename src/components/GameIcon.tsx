@@ -29,15 +29,6 @@ export const GameIcon: React.FC<GameIconProps> = ({ id, accent, className = 'w-1
 
 function renderSvg(id: GameId) {
   switch (id) {
-    case 'water-sort':
-      return (
-        <svg viewBox="0 0 24 24" className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="1.8">
-          <path d="M7 4h4v12a2 2 0 0 1-4 0V4Z" strokeLinecap="round" strokeLinejoin="round" />
-          <path d="M7 11h4M7 14h4" strokeLinecap="round" />
-          <path d="M14 6h4v10a2 2 0 0 1-4 0V6Z" strokeLinecap="round" strokeLinejoin="round" />
-          <path d="M14 13h4" strokeLinecap="round" />
-        </svg>
-      );
     case 'unblock':
       return (
         <svg viewBox="0 0 24 24" className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="1.8">
@@ -64,13 +55,7 @@ function renderSvg(id: GameId) {
           <circle cx="9.5" cy="14.5" r="1.5" />
         </svg>
       );
-    case 'arrows-escape':
-      return (
-        <svg viewBox="0 0 24 24" className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="1.8">
-          <path d="M5 12h14m0 0-4-4m4 4-4 4" strokeLinecap="round" strokeLinejoin="round" />
-          <path d="M12 19V5m0 0-3 3m3-3 3 3" strokeOpacity="0.55" strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-      );
+
     case 'crossword':
       return (
         <svg viewBox="0 0 24 24" className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="1.8">
@@ -87,15 +72,7 @@ function renderSvg(id: GameId) {
           <path d="M10.8 7.2 7.2 14.8M13.2 7.2l3.6 7.6M8.5 17h7" strokeLinecap="round" />
         </svg>
       );
-    case 'spot-diff':
-      return (
-        <svg viewBox="0 0 24 24" className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="1.8">
-          <rect x="3" y="5" width="8" height="14" rx="2" />
-          <rect x="13" y="5" width="8" height="14" rx="2" />
-          <circle cx="7" cy="10" r="1.2" fill="currentColor" />
-          <path d="M15.5 10h3M17 8.5v3" strokeLinecap="round" />
-        </svg>
-      );
+
     case 'solitaire':
       return (
         <svg viewBox="0 0 24 24" className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="1.8">
@@ -119,15 +96,6 @@ function renderSvg(id: GameId) {
           <path d="M8.5 6H14a2 2 0 0 1 2 2v8" strokeLinecap="round" />
           <circle cx="6" cy="18" r="2" />
           <path d="M6 16v-4a2 2 0 0 1 2-2h3" strokeOpacity="0.55" strokeLinecap="round" />
-        </svg>
-      );
-    case 'memory-matrix':
-      return (
-        <svg viewBox="0 0 24 24" className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="1.8">
-          <rect x="4" y="4" width="6.5" height="6.5" rx="1.5" fill="currentColor" fillOpacity="0.35" />
-          <rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5" />
-          <rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5" />
-          <rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5" fill="currentColor" fillOpacity="0.35" />
         </svg>
       );
   }

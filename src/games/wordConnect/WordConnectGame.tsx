@@ -14,7 +14,7 @@ import {
   evaluateSubmittedWord,
   getWordConnectCells,
 } from './logic';
-import { mulberry32 } from '../waterSort/logic';
+import { mulberry32 } from '../../utils/random';
 import { sound } from '../../utils/sound';
 import { VictoryModal } from '../../components/VictoryModal';
 

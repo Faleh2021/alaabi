@@ -83,7 +83,7 @@ export const HomeHub: React.FC<HomeHubProps> = ({
           <p className="text-sm text-slate-400 mt-0.5 leading-relaxed">
             {UPCOMING_GAMES_COUNT > 0
               ? `${ACTIVE_GAMES_COUNT} ألعاب متكاملة متاحة الآن بدون إنترنت، و${UPCOMING_GAMES_COUNT} ألعاب إضافية في التحديثات القادمة.`
-              : `${ACTIVE_GAMES_COUNT} لعبة متكاملة متاحة الآن بدون إنترنت بإجمالي ${TOTAL_AVAILABLE_LEVELS} مرحلة.`}
+              : `${ACTIVE_GAMES_COUNT} ${ACTIVE_GAMES_COUNT >= 3 && ACTIVE_GAMES_COUNT <= 10 ? 'ألعاب' : 'لعبة'} متكاملة متاحة الآن بدون إنترنت بإجمالي ${TOTAL_AVAILABLE_LEVELS} مرحلة.`}
           </p>
         </div>
 

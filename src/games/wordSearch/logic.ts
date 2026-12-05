@@ -1,4 +1,4 @@
-import { mulberry32 } from '../waterSort/logic';
+import { mulberry32 } from '../../utils/random';
 
 export interface WordSearchCell {
   r: number;

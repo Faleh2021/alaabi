@@ -2,15 +2,6 @@ import type { GameMeta } from '../types/game';
 
 export const GAMES_REGISTRY: GameMeta[] = [
   {
-    id: 'water-sort',
-    titleAr: 'فرز الألوان',
-    subtitleAr: 'ترتيب السوائل المنطقي',
-    descriptionAr: 'اسكب السوائل الملونة بين الأنابيب حتى يحتوي كل أنبوب على لون واحد متكامل.',
-    totalLevels: 30,
-    active: true,
-    accent: 'cyan',
-  },
-  {
     id: 'unblock',
     titleAr: 'فك الحصار',
     subtitleAr: 'ألغاز الانزلاق الاستراتيجية',
@@ -38,15 +29,6 @@ export const GAMES_REGISTRY: GameMeta[] = [
     accent: 'emerald',
   },
   {
-    id: 'arrows-escape',
-    titleAr: 'لغز الأسهم',
-    subtitleAr: 'تحدي المسارات المتقاطعة',
-    descriptionAr: 'أطلق الأسهم بالترتيب الصحيح لإخراجها دون تصادم عبر تحليل الاتجاهات.',
-    totalLevels: 30,
-    active: true,
-    accent: 'sky',
-  },
-  {
     id: 'crossword',
     titleAr: 'كلمات متقاطعة',
     subtitleAr: 'تحدي المعرفة والمفردات',
@@ -63,15 +45,6 @@ export const GAMES_REGISTRY: GameMeta[] = [
     totalLevels: 30,
     active: true,
     accent: 'emerald',
-  },
-  {
-    id: 'spot-diff',
-    titleAr: 'اكتشف الاختلافات',
-    subtitleAr: 'قوة الملاحظة البصرية',
-    descriptionAr: 'قارن بين اللوحات الدقيقة واستخرج الاختلافات المخفية بدقة.',
-    totalLevels: 30,
-    active: true,
-    accent: 'amber',
   },
   {
     id: 'solitaire',
@@ -99,15 +72,6 @@ export const GAMES_REGISTRY: GameMeta[] = [
     totalLevels: 30,
     active: true,
     accent: 'rose',
-  },
-  {
-    id: 'memory-matrix',
-    titleAr: 'مصفوفة الذاكرة',
-    subtitleAr: 'تنشيط الذاكرة البصرية',
-    descriptionAr: 'احفظ مواضع المربعات المضيئة وأعد تشكيل النمط بدقة متزايدة.',
-    totalLevels: 30,
-    active: true,
-    accent: 'violet',
   },
 ];
 

@@ -12,18 +12,14 @@ import { sound } from './utils/sound';
 import { HomeHub } from './components/HomeHub';
 import { LevelSelector } from './components/LevelSelector';
 import { OfflineIndicator } from './components/OfflineIndicator';
-import { WaterSortGame } from './games/waterSort/WaterSortGame';
 import { UnblockGame } from './games/unblock/UnblockGame';
 import { WordSearchGame } from './games/wordSearch/WordSearchGame';
 import { MahjongGame } from './games/mahjong/MahjongGame';
-import { ArrowsGame } from './games/arrows/ArrowsGame';
 import { CrosswordGame } from './games/crossword/CrosswordGame';
 import { WordConnectGame } from './games/wordConnect/WordConnectGame';
-import { SpotDifferencesGame } from './games/spotDiff/SpotDifferencesGame';
 import { SolitaireGame } from './games/solitaire/SolitaireGame';
 import { SudokuGame } from './games/sudoku/SudokuGame';
 import { FlowConnectGame } from './games/flowConnect/FlowConnectGame';
-import { MemoryMatrixGame } from './games/memoryMatrix/MemoryMatrixGame';
 
 type RouteView =
   | { screen: 'hub' }
@@ -31,18 +27,14 @@ type RouteView =
   | { screen: 'play'; gameId: ActiveGameId; level: number };
 
 const ACTIVE_GAME_IDS: ActiveGameId[] = [
-  'water-sort',
   'unblock',
   'word-search',
   'mahjong',
-  'arrows-escape',
   'crossword',
   'word-connect',
-  'spot-diff',
   'solitaire',
   'sudoku',
   'flow-connect',
-  'memory-matrix',
 ];
 
 export default function App() {
@@ -60,7 +52,7 @@ export default function App() {
         return { screen: 'levels', gameId: g };
       }
       if (params.get('autostart') === '1') {
-        return { screen: 'play', gameId: 'water-sort', level: 1 };
+        return { screen: 'play', gameId: 'unblock', level: 1 };
       }
     }
     return { screen: 'hub' };
@@ -133,18 +125,7 @@ export default function App() {
         />
       )}
 
-      {view.screen === 'play' && view.gameId === 'water-sort' && (
-        <WaterSortGame
-          level={view.level}
-          onBackToLevels={() => setView({ screen: 'levels', gameId: 'water-sort' })}
-          onSelectLevel={(nextLevel) =>
-            setView({ screen: 'play', gameId: 'water-sort', level: nextLevel })
-          }
-          onComplete={(lvl, stars, moves) =>
-            handleCompleteLevel('water-sort', lvl, stars, moves)
-          }
-        />
-      )}
+
 
       {view.screen === 'play' && view.gameId === 'unblock' && (
         <UnblockGame
@@ -185,18 +166,7 @@ export default function App() {
         />
       )}
 
-      {view.screen === 'play' && view.gameId === 'arrows-escape' && (
-        <ArrowsGame
-          level={view.level}
-          onBackToLevels={() => setView({ screen: 'levels', gameId: 'arrows-escape' })}
-          onSelectLevel={(nextLevel) =>
-            setView({ screen: 'play', gameId: 'arrows-escape', level: nextLevel })
-          }
-          onComplete={(lvl, stars, moves) =>
-            handleCompleteLevel('arrows-escape', lvl, stars, moves)
-          }
-        />
-      )}
+
 
       {view.screen === 'play' && view.gameId === 'crossword' && (
         <CrosswordGame
@@ -224,18 +194,7 @@ export default function App() {
         />
       )}
 
-      {view.screen === 'play' && view.gameId === 'spot-diff' && (
-        <SpotDifferencesGame
-          level={view.level}
-          onBackToLevels={() => setView({ screen: 'levels', gameId: 'spot-diff' })}
-          onSelectLevel={(nextLevel) =>
-            setView({ screen: 'play', gameId: 'spot-diff', level: nextLevel })
-          }
-          onComplete={(lvl, stars, mistakes) =>
-            handleCompleteLevel('spot-diff', lvl, stars, mistakes)
-          }
-        />
-      )}
+
 
       {view.screen === 'play' && view.gameId === 'solitaire' && (
         <SolitaireGame
@@ -276,18 +235,7 @@ export default function App() {
         />
       )}
 
-      {view.screen === 'play' && view.gameId === 'memory-matrix' && (
-        <MemoryMatrixGame
-          level={view.level}
-          onBackToLevels={() => setView({ screen: 'levels', gameId: 'memory-matrix' })}
-          onSelectLevel={(nextLevel) =>
-            setView({ screen: 'play', gameId: 'memory-matrix', level: nextLevel })
-          }
-          onComplete={(lvl, stars, mistakes) =>
-            handleCompleteLevel('memory-matrix', lvl, stars, mistakes)
-          }
-        />
-      )}
+
 
       <OfflineIndicator />
     </div>

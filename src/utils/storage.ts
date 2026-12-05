@@ -5,18 +5,14 @@ const SETTINGS_KEY = 'alaabi_settings_v1';
 
 export function createInitialProgress(): AllGamesProgress {
   return {
-    'water-sort': { unlockedLevel: 1, completedLevels: {} },
     unblock: { unlockedLevel: 1, completedLevels: {} },
     'word-search': { unlockedLevel: 1, completedLevels: {} },
     mahjong: { unlockedLevel: 1, completedLevels: {} },
-    'arrows-escape': { unlockedLevel: 1, completedLevels: {} },
     crossword: { unlockedLevel: 1, completedLevels: {} },
     'word-connect': { unlockedLevel: 1, completedLevels: {} },
-    'spot-diff': { unlockedLevel: 1, completedLevels: {} },
     solitaire: { unlockedLevel: 1, completedLevels: {} },
     sudoku: { unlockedLevel: 1, completedLevels: {} },
     'flow-connect': { unlockedLevel: 1, completedLevels: {} },
-    'memory-matrix': { unlockedLevel: 1, completedLevels: {} },
   };
 }
 
@@ -33,18 +29,14 @@ export function parseAndMigrateProgress(raw: string | null): AllGamesProgress {
   try {
     const parsed = JSON.parse(raw) as Partial<AllGamesProgress>;
     return {
-      'water-sort': normalizeGameProgress(parsed['water-sort'], base['water-sort']),
       unblock: normalizeGameProgress(parsed.unblock, base.unblock),
       'word-search': normalizeGameProgress(parsed['word-search'], base['word-search']),
       mahjong: normalizeGameProgress(parsed.mahjong, base.mahjong),
-      'arrows-escape': normalizeGameProgress(parsed['arrows-escape'], base['arrows-escape']),
       crossword: normalizeGameProgress(parsed.crossword, base.crossword),
       'word-connect': normalizeGameProgress(parsed['word-connect'], base['word-connect']),
-      'spot-diff': normalizeGameProgress(parsed['spot-diff'], base['spot-diff']),
       solitaire: normalizeGameProgress(parsed.solitaire, base.solitaire),
       sudoku: normalizeGameProgress(parsed.sudoku, base.sudoku),
       'flow-connect': normalizeGameProgress(parsed['flow-connect'], base['flow-connect']),
-      'memory-matrix': normalizeGameProgress(parsed['memory-matrix'], base['memory-matrix']),
     };
   } catch {
     return base;

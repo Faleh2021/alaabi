@@ -1,30 +1,22 @@
 export type GameId =
-  | 'water-sort'
   | 'unblock'
   | 'word-search'
   | 'mahjong'
-  | 'arrows-escape'
   | 'crossword'
   | 'word-connect'
-  | 'spot-diff'
   | 'solitaire'
   | 'sudoku'
-  | 'flow-connect'
-  | 'memory-matrix';
+  | 'flow-connect';
 
 export type ActiveGameId =
-  | 'water-sort'
   | 'unblock'
   | 'word-search'
   | 'mahjong'
-  | 'arrows-escape'
   | 'crossword'
   | 'word-connect'
-  | 'spot-diff'
   | 'solitaire'
   | 'sudoku'
-  | 'flow-connect'
-  | 'memory-matrix';
+  | 'flow-connect';
 
 export type AccentColor = 'emerald' | 'cyan' | 'amber' | 'rose' | 'violet' | 'sky';
 
